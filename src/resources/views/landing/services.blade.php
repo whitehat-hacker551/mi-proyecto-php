@@ -2,12 +2,16 @@
 
 @section('title', 'Servicios')
 
+@section('styles')
+    <link rel="stylesheet" href="{{ asset('assets/css/services.css') }}">
+@endsection
+
 @section('header')
     <h1>Servicios de Cali</h1>
 @endsection
 
 @section('content')
-    <section class="services-grid" aria-label="Viajes disponibles">
+    <section>
         <x-card
             title="Barcelona"
             imagen="assets/images/Barcelona.webp"

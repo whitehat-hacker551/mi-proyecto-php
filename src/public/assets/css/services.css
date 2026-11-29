@@ -1,19 +1,21 @@
-div{
+section{
     display: flex;
+    flex-direction: row;
     width: 80%;
 }
 
-div > div{
+section > div{
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
 
-    button{
-
-    border: 2px solid teal;
-    background-color: darkblue;
-    font-size: 17px;
-    color: white;
-    
+    a{
+        border: 2px solid teal;
+        background-color: darkblue;
+        font-size: 17px;
+        color: white;
+        text-decoration: none;
+        padding: 10px;
     }
 }

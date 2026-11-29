@@ -7,6 +7,7 @@
         @yield('title')
     </title>
     <link rel="stylesheet" href="{{ asset('assets/css/commonLayout.css') }}">
+    @yield('styles')
 </head>
 
 <body>
