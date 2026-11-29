@@ -20,7 +20,8 @@
     </main>
 
     <footer>
-
+        @include('_partials.footer')
+        @yield('footer')
     </footer>
 </body>
 

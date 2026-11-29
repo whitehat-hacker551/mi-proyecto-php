@@ -9,9 +9,11 @@ div > div{
     align-items: center;
 
     button{
+
     border: 2px solid teal;
     background-color: darkblue;
     font-size: 17px;
     color: white;
+    
     }
 }
