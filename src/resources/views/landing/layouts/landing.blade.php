@@ -20,10 +20,7 @@
         @yield('content')
     </main>
 
-    <footer>
-        @include('_partials.footer')
-        @yield('footer')
-    </footer>
+    @include('_partials.footer')
 </body>
 
 </html>

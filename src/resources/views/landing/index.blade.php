@@ -2,6 +2,10 @@
 
 @section('title', 'Inicio')
 
+@section('styles')
+    <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}">
+@endsection
+
 @section('header')
     <h1>Agencia de viajes de David Calinescu</h1>
 @endsection
