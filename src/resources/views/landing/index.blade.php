@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}">
 </head>
 <body>
+    
     @extends('landing.layouts.landing')
 @section('title', 'Inicio')
 
@@ -21,7 +22,6 @@
 </div>
 
 @endsection
-
 
 </body>
 </html>

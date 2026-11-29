@@ -5,14 +5,11 @@
 @endsection
 @section('content')
 
-<x-card title="Servicio 1" >
-    <p>Descripción breve del servicio 1</p>
+<x-card title="Barcelona" imagen="assets/images/servicios.png" precio="300€" duracion="10 horas"   >
 </x-card>
-<x-card title="Servicio 2" >
-    <p>Descripción breve del servicio 2</p>
+<x-card title="Extremadura" imagen="assets/images/servicios.png" precio="400€" duracion="3 horas"  >
 </x-card>
-<x-card title="Servicio 3" >
-    <p>Descripción breve del servicio 3</p>
+<x-card title="Valencia" imagen="assets/images/servicios.png" precio="500€" duracion="12 horas"   >
 </x-card>
 
 @endsection
