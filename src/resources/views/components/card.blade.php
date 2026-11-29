@@ -1,4 +1,5 @@
 <link rel="stylesheet" href="{{ asset('assets/css/card.css') }}">
+
 @props(['title','imagen','precio','duracion'])
 <div class="card">
     @isset($title)
