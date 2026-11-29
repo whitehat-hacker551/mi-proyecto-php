@@ -24,7 +24,7 @@
     @endisset
     </div>
     <div>
-        <Button>Ver más</Button>
+        {{ $slot }}
     </div>
     
 </div>

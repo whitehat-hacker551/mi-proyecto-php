@@ -1,4 +1,14 @@
-@extends('landing.layouts.landing')
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+</head>
+<body>
+   @extends('landing.layouts.landing')
 @section('title', 'Contacto')
 @section('header')
     <h1>Contacto</h1>
@@ -8,4 +18,6 @@
     <p><strong>Teléfono:</strong>645447812</p>
     <p><strong>Email:</strong> agenciaViajesCali@ieselgrao.es</p>
     <p><strong>Dirección:</strong>Calle Escalante Nº8</p>
-@endsection
+@endsection 
+</body>
+</html>

@@ -1,4 +1,13 @@
-@extends('landing.layouts.landing')
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    @extends('landing.layouts.landing')
 @section('title', 'Sobre nosotros')
 @section('header')
     <h1>Sobre nosotros</h1>
@@ -6,3 +15,7 @@
 @section('content')
     <p>Información sobre nuestra empresa.</p>
 @endsection
+
+
+</body>
+</html>
