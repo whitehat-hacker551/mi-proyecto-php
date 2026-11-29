@@ -1,31 +1,27 @@
-<link rel="stylesheet" href="{{ asset('assets/css/card.css') }}">
+@props(['title', 'imagen', 'precio', 'duracion', 'descripcion'])
 
-@props(['title','imagen','precio','duracion'])
 <div class="card">
     @isset($title)
-    <h2>{{ $title }}</h2>
-    @endisset
-    <div>
-    @isset($title)
-    <p>Descripción breve de {{ $title }}</p>
-    @endisset
-
-    @isset($duracion)
-    <p>Duración del viaje:{{ $duracion }}</p>
+        <h2>{{ $title }}</h2>
     @endisset
 
     @isset($imagen)
-        <img src="{{ asset($imagen) }}" alt="Servicio">
+        <img src="{{ asset($imagen) }}" alt="Vista de {{ $title }}">
     @endisset
 
-    @isset($precio)
-    <p>
-    {{ $precio }}
-    </p>
-    @endisset
-    </div>
-    <div>
+    <div class="card-content">
+        @isset($descripcion)
+            <p>{{ $descripcion }}</p>
+        @endisset
+
+        @isset($duracion)
+            <p><strong>Duración:</strong> {{ $duracion }} días</p>
+        @endisset
+
+        @isset($precio)
+            <p><strong>Precio:</strong> {{ $precio }}</p>
+        @endisset
+
         {{ $slot }}
     </div>
-    
 </div>
