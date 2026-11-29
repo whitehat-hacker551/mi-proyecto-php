@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="{{ asset('assets/css/card.css') }}">
 @props(['title','imagen','precio','duracion'])
 <div class="card">
     @isset($title)
@@ -5,13 +6,7 @@
     @endisset
     <div>
     @isset($title)
-    <p>Descripción breve del {{ $title }}</p>
-    @endisset
-
-    @isset($precio)
-    <p>
-    {{ $precio }}
-    </p>
+    <p>Descripción breve de {{ $title }}</p>
     @endisset
 
     @isset($duracion)
@@ -19,7 +14,13 @@
     @endisset
 
     @isset($imagen)
-        <img src="{{ asset($imagen) }}" alt="Servicio" width="128px">
+        <img src="{{ asset($imagen) }}" alt="Servicio">
+    @endisset
+
+    @isset($precio)
+    <p>
+    {{ $precio }}
+    </p>
     @endisset
     </div>
     <div>
