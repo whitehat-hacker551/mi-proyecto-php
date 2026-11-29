@@ -19,7 +19,7 @@
             duracion="10"
             descripcion="Arquitectura modernista, playas urbanas y gastronomía mediterránea."
         >
-            <a class="card-link" href="https://es.wikipedia.org/wiki/Barcelona">Ver más</a>
+            <a href="https://es.wikipedia.org/wiki/Barcelona">Ver más</a>
         </x-card>
 
         <x-card
@@ -29,7 +29,7 @@
             duracion="5"
             descripcion="Naturaleza, pueblos con historia y monumentos de gran patrimonio."
         >
-            <a class="card-link" href="https://es.wikipedia.org/wiki/Extremadura">Ver más</a>
+            <a href="https://es.wikipedia.org/wiki/Extremadura">Ver más</a>
         </x-card>
 
         <x-card
@@ -39,7 +39,7 @@
             duracion="12"
             descripcion="Ciudad de las Artes, playas y una tradición culinaria mundialmente conocida."
         >
-            <a class="card-link" href="https://es.wikipedia.org/wiki/Valencia">Ver más</a>
+            <a href="https://es.wikipedia.org/wiki/Valencia">Ver más</a>
         </x-card>
     </section>
 @endsection

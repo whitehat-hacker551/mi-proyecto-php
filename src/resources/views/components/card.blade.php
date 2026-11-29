@@ -9,7 +9,7 @@
         <img src="{{ asset($imagen) }}" alt="Vista de {{ $title }}">
     @endisset
 
-    <div class="card-content">
+    <div>
         @isset($descripcion)
             <p>{{ $descripcion }}</p>
         @endisset
