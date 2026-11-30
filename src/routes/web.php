@@ -2,11 +2,37 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Models\Note;
-
+use App\Models\Employee;
 
 Route::view('/', 'landing.index')->name('home');
 Route::view('/services', 'landing.services')->name('services');
 Route::view('/contact', 'landing.contact')->name('contact');
+
+Route::get('/crear-empleado', function () {
+    $employee = new Employee();
+    $employee->emp_id = 11;
+    $employee->emp_firstname = 'David Gabriel';
+    $employee->emp_lastname = 'Calinescu';
+    $employee->emp_birth_date='1992-05-14';
+    $employee->emp_hire_date='2024-09-01';
+    $employee->salary=3200.59;
+    $employee->save();
+    return 'Empleado creado';
+});
+
+Route::get('/eliminar-empleado', function () {
+    $employee = Empleado::first(); // Suponiendo que es el primer empleado creado
+    /** $employee = Empleado::find(3); Si queremos acceder a un ID concreto */
+    if ($employee) {
+        $employee->delete();
+        return 'Empleado eliminado con éxito';
+    }
+    return 'No hay empleados para eliminar';
+});
+
+
+
+
 
 Route::get('/crear-nota', function () {
     $note = new Note();
