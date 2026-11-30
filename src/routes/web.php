@@ -21,7 +21,7 @@ Route::get('/crear-empleado', function () {
 });
 
 Route::get('/eliminar-empleado', function () {
-    $employee = Empleado::first(); // Suponiendo que es el primer empleado creado
+    $employee = Employee::first(); // Suponiendo que es el primer empleado creado
     /** $employee = Empleado::find(3); Si queremos acceder a un ID concreto */
     if ($employee) {
         $employee->delete();
