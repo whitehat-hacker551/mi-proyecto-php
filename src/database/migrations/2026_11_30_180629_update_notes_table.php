@@ -13,7 +13,7 @@ return new class extends Migration
     {
        Schema::table('notes', function (Blueprint $table) {
             $table->string('author')->after('description')->nullable();
-        });
+});
     }
 
     /**
