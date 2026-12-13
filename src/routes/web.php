@@ -14,10 +14,10 @@ Route::view('/contact', 'landing.contact')->name('contact');
 Route::get('/create', [UserController::class, 'create'])->name('user.create');
 Route::get('/filter', [UserController::class, 'filter'])->name('user.filter');
 
-Route::get('/filterEmployeeById',[EmployeeController::class,'filterById'])->name('employee.filterById');
-Route::get('/filterEmployeeByLastName',[EmployeeController::class,'filterByLastName'])->name('employee.filterByLastName');
-Route::get('/filterEmployeeByLastNameStartsWith',[EmployeeController::class,'filterByLastNameStartsWith'])->name('employee.filterByLastNameStartsWith');
-Route::get('/filterEmployeeByBornIn',[EmployeeController::class,'filterByBornIn'])->name('employee.filterByBornIn');
+Route::get('/employees/by-id',[EmployeeController::class,'filterById'])->name('employees.byId');
+Route::get('/employees/by-lastname',[EmployeeController::class,'filterByLastName'])->name('employees.byLastName');
+Route::get('/employees/filter-letter',[EmployeeController::class,'filterByLastNameStartsWith'])->name('employees.starts');
+Route::get('/employees/filter-year',[EmployeeController::class,'filterByBornIn'])->name('employees.born');
 
 
 
