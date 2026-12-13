@@ -5,6 +5,7 @@ use App\Models\Note;
 use App\Models\Employee;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\RecursoController;
+use App\Http\Controllers\EmployeeController;
 
 
 Route::get('/', [UserController::class, 'index'])->name('user.index');
@@ -12,6 +13,15 @@ Route::view('/services', 'landing.services')->name('services');
 Route::view('/contact', 'landing.contact')->name('contact');
 Route::get('/create', [UserController::class, 'create'])->name('user.create');
 Route::get('/filter', [UserController::class, 'filter'])->name('user.filter');
+
+Route::get('/filterEmployeeById',[EmployeeController::class,'filterById'])->name('employee.filterById');
+Route::get('/filterEmployeeByLastName',[EmployeeController::class,'filterByLastName'])->name('employee.filterByLastName');
+Route::get('/filterEmployeeByLastNameStartsWith',[EmployeeController::class,'filterByLastNameStartsWith'])->name('employee.filterByLastNameStartsWith');
+Route::get('/filterEmployeeByBornIn',[EmployeeController::class,'filterByBornIn'])->name('employee.filterByBornIn');
+
+
+
+
 
 Route::get('/crear-empleado', function () {
     $employee = new Employee();
