@@ -3,6 +3,8 @@
 use Illuminate\Support\Facades\Route;
 use App\Models\Note;
 use App\Models\Employee;
+use App\Http\Controllers\NoteController;
+
 
 Route::view('/', 'landing.index')->name('home');
 Route::view('/services', 'landing.services')->name('services');
@@ -30,7 +32,17 @@ Route::get('/eliminar-empleado', function () {
     return 'No hay empleados para eliminar';
 });
 
+Route::get('/nota/{id}', function ($id) {
+    
+return "Mostrando la nota con ID: $id";
+});
 
+Route::get('/usuario/{id}/nota/{nota_id}', function ($id, $nota_id) {
+    
+return "Usuario $id - Nota $nota_id";
+});
+
+Route::get('/note/{id}', [NoteController::class, 'show'])->name('note.show');
 
 
 

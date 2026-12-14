@@ -8,7 +8,7 @@ class Note extends Model
 {
     // Especificar el nombre de la tabla
     protected $table = 'notes';
-    protected $fillable = ['title', 'description', 'done', 'deadline'];
+    protected $fillable = ['title', 'description', 'date', 'done'];
     protected $hidden = ['created_at', 'updated_at'];
     protected $casts = [
         'done' => 'boolean',
