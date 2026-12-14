@@ -3,12 +3,25 @@
 use Illuminate\Support\Facades\Route;
 use App\Models\Note;
 use App\Models\Employee;
+use App\Http\Controllers\UserController;
+use App\Http\Controllers\RecursoController;
+use App\Http\Controllers\EmployeeController;
 use App\Http\Controllers\NoteController;
 
-
-Route::view('/', 'landing.index')->name('home');
+Route::get('/', [UserController::class, 'index'])->name('user.index');
 Route::view('/services', 'landing.services')->name('services');
 Route::view('/contact', 'landing.contact')->name('contact');
+Route::get('/create', [UserController::class, 'create'])->name('user.create');
+Route::get('/filter', [UserController::class, 'filter'])->name('user.filter');
+
+Route::get('/employees/by-id',[EmployeeController::class,'filterById'])->name('employees.byId');
+Route::get('/employees/by-lastname',[EmployeeController::class,'filterByLastName'])->name('employees.byLastName');
+Route::get('/employees/filter-letter',[EmployeeController::class,'filterByLastNameStartsWith'])->name('employees.starts');
+Route::get('/employees/filter-year',[EmployeeController::class,'filterByBornIn'])->name('employees.born');
+
+
+
+
 
 Route::get('/crear-empleado', function () {
     $employee = new Employee();
@@ -64,3 +77,13 @@ Route::get('/eliminar-nota', function () {
     }
     return 'No hay notas para eliminar';
 });
+
+Route::get('/recursos', [RecursoController::class, 'index'])->name('recursos.index');
+
+Route::get('/recursos/create/{id}', [
+        RecursoController::class, 'createForUser'
+        ])->name('recursos.createForUser');
+
+Route::get('/usersWithResources', [
+                UserController::class, 'usersWithResources'
+                ])->name('users.withResources');

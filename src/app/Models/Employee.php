@@ -12,5 +12,12 @@ class Employee extends Model
         protected $keyType='int';
         protected $fillable=['emp_id','emp_firstname','emp_lastname','emp_birth_date','emp_hire_date','salary'];
         
+protected function casts(): array
+{
+    return [
+        'emp_birth_date' => 'date',
+        'emp_hire_date' => 'date',
+    ];
+}
 
 }
