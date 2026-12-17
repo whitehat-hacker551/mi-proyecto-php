@@ -20,9 +20,6 @@ Route::get('/employees/filter-letter',[EmployeeController::class,'filterByLastNa
 Route::get('/employees/filter-year',[EmployeeController::class,'filterByBornIn'])->name('employees.born');
 
 
-
-
-
 Route::get('/crear-empleado', function () {
     $employee = new Employee();
     $employee->emp_id = 11;
@@ -45,38 +42,20 @@ Route::get('/eliminar-empleado', function () {
     return 'No hay empleados para eliminar';
 });
 
-Route::get('/nota/{id}', function ($id) {
-    
-return "Mostrando la nota con ID: $id";
-});
+
 
 Route::get('/usuario/{id}/nota/{nota_id}', function ($id, $nota_id) {
     
 return "Usuario $id - Nota $nota_id";
 });
 
+Route::get('/note', [NoteController::class, 'index'])->name('note.index');
+Route::get('/note/create', [NoteController::class, 'create'])->name('note.create');
 Route::get('/note/{id}', [NoteController::class, 'show'])->name('note.show');
-
-
-
-Route::get('/crear-nota', function () {
-    $note = new Note();
-    $note->title = 'Mi primer nota';
-    $note->description = 'Descripción de la nota';
-    $note->done = false;
-    $note->save();
-    return 'Nota creada';
-});
-
-Route::get('/eliminar-nota', function () {
-    $note = Note::first(); // Suponiendo que es la primera nota creada
-    /** $note = Note::find(3); Si queremos acceder a un ID concreto */
-    if ($note) {
-        $note->delete();
-        return 'Nota eliminada con éxito';
-    }
-    return 'No hay notas para eliminar';
-});
+Route::post('/note/store', [NoteController::class, 'store'])->name('note.store');
+Route::get('/note/edit/{note}', [NoteController::class, 'edit'])->name('note.edit');
+Route::put('/note/update/{note}', [NoteController::class, 'update'])->name('note.update');
+Route::delete('/note/destroy/{note}', [NoteController::class, 'destroy'])->name('note.destroy');
 
 Route::get('/recursos', [RecursoController::class, 'index'])->name('recursos.index');
 
